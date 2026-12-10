@@ -1,0 +1,86 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.0*%
+%TF.CreationDate,2026-11-30T17:26:36+02:00*%
+%TF.ProjectId,Kravchenko_AS_41_Lab3,4b726176-6368-4656-9e6b-6f5f41535f34,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.0) date 2026-11-30 17:26:36*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%TA.AperFunction,ComponentPad*%
+%ADD10C,1.500000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11RoundRect,0.250001X0.499999X-0.499999X0.499999X0.499999X-0.499999X0.499999X-0.499999X-0.499999X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12C,1.600000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,J1,6,Pin_6_6*%
+%TO.N,GNDD*%
+X103482000Y-60342000D03*
+%TO.P,J1,5,Pin_5_5*%
+%TO.N,+12P*%
+X103482000Y-63342000D03*
+%TO.P,J1,4,Pin_4_4*%
+%TO.N,unconnected-(J1-Pin_4-Pad4)*%
+X103482000Y-66342000D03*
+%TO.P,J1,3,Pin_3_3*%
+%TO.N,unconnected-(J1-Pin_3-Pad3)*%
+X100482000Y-60342000D03*
+%TO.P,J1,2,Pin_2_2*%
+%TO.N,GND*%
+X100482000Y-63342000D03*
+D11*
+%TO.P,J1,1,Pin_1_1*%
+%TO.N,Net-(D1-A)*%
+X100482000Y-66342000D03*
+%TD*%
+D12*
+%TO.P,U2,8,NC_8*%
+%TO.N,unconnected-(U2-NC-Pad8)*%
+X119916000Y-49784000D03*
+%TO.P,U2,7,Vout-_7*%
+%TO.N,GNDD*%
+X119916000Y-52324000D03*
+%TO.P,U2,6,Vout+_6*%
+%TO.N,+12P*%
+X119916000Y-54864000D03*
+%TO.P,U2,5,NC_5*%
+%TO.N,unconnected-(U2-NC-Pad5)*%
+X119916000Y-57404000D03*
+%TO.P,U2,3,RC_3*%
+%TO.N,unconnected-(U2-RC-Pad3)*%
+X119916000Y-62484000D03*
+%TO.P,U2,2,Vin+_2*%
+%TO.N,Net-(D1-K)*%
+X119916000Y-65024000D03*
+%TO.P,U2,1,Vin-_1*%
+%TO.N,GND*%
+X119916000Y-67564000D03*
+%TD*%
+M02*
